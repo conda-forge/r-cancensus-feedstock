@@ -3,7 +3,7 @@
 
 package:
   name: r-cancensus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f1d430eab13c1051ef5960d039220074688e56b370cd1f076b3ffbe0fdbcdac4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
